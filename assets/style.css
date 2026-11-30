@@ -80,6 +80,8 @@ main {
 
 .img-header {
     width: 100%;
+    height: auto;
+    display: block;
 }
 
 .text-header {
@@ -162,6 +164,9 @@ main {
         --columns: 4;
     }
 
+    body {
+        height: 100vh;
+    }
 
     .text-header {
         max-width: 1200px;
