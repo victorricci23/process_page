@@ -80,8 +80,10 @@ main {
 
 .img-header {
     width: 100%;
+    max-width: 1280px;   /* ou 1200px, 1000px, etc. */
     height: auto;
     display: block;
+    margin: 0 auto;
 }
 
 .text-header {
