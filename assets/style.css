@@ -8,17 +8,28 @@
     --columns: 1;
 }
 
+@font-face {
+    font-family: "Red Hat Display Fallback";
+    src: local("Arial");
+    size-adjust: 105%; /* ajuste esse valor se necessário */
+    ascent-override: 90%;
+    descent-override: 22%;
+    line-gap-override: 0%;
+}
+
 p {
     font-size: clamp(1rem, 4vw, 1.2rem);
     color: #6B7280;
     margin-left: 20px;
+    padding-right: 50px;
 }
 
 h1 {
-    font-size: clamp(1.3rem, 4vw, 1.8rem);
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
     color: #374151;
     margin-left: 20px;
     font-weight: 750;
+    max-width: 350px;
 }
 
 h2 {
@@ -39,10 +50,11 @@ body {
     flex-direction: column;
     justify-content: flex-start;
     align-items: stretch;
-    font-family: "Red Hat Display", sans-serif;
+    font-family: "Red Hat Display", "Red Hat Display Fallback", system-ui, -apple-system, sans-serif;
 
     position: relative;
     isolation: isolate;
+    background-color: #FFFFFF;
 }
 
 body::after {
@@ -60,7 +72,7 @@ body::after {
 
     /* Desenha as linhas verticais */
     background: repeating-linear-gradient(to right,
-            #d5d5e0 0 1px,
+            #DEDDEB 0 1px,
             transparent 1px calc(100% / var(--columns)));
 
     mask-image: repeating-linear-gradient(to bottom,
@@ -98,7 +110,7 @@ main {
 }
 
 .text-header p {
-    font-size: clamp(1.2rem, 4vw, 1.5rem);
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
     font-weight: 700;
     color: #6B59D0;
 }
@@ -150,6 +162,10 @@ main {
 
     h1 {
         max-width: 600px;
+    }
+
+    main {
+        gap: 70px;
     }
 
     .main-content {
